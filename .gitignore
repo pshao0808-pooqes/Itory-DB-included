@@ -1,0 +1,39 @@
+# Secrets and Environment Variables
+.env
+**/.env
+**/*serviceAccountKey.json
+**/alembic.ini
+
+# Dependencies
+node_modules/
+**/node_modules/
+venv/
+env/
+**/venv/
+**/env/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Output / Build directories
+output/
+**/output/
+dist/
+**/dist/
+build/
+**/build/
+
+# OS and IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
