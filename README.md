@@ -36,7 +36,7 @@ itory_DB/
 ## 🛠 기술 스택 (Tech Stack)
 
 ### Backend (서버 및 AI)
-- **Language**: Python 3.x
+- **Language**: Python 3.10
 - **Web Framework**: FastAPI, Uvicorn
 - **Database**: MySQL (SQLAlchemy ORM, Alembic 마이그레이션)
 - **AI Models**: Google Gemini API (텍스트/멀티모달), ElevenLabs (TTS)
